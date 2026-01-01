@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "talapat.apis", "talapat.apis\talapat.apis.csproj", "{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "talabatDomain.core", "talabatDomain.core\talabatDomain.core.csproj", "{9098E804-88F8-41AD-AB23-BCF950747ACF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "talapat.Reposatory", "talapat.Reposatory\talapat.Reposatory.csproj", "{1E2125AB-5956-46F6-9832-F2833EDB65D7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "talapat.services", "talapat.services\talapat.services.csproj", "{876714ED-47E2-4073-8ECD-AB9975DC4F24}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9098E804-88F8-41AD-AB23-BCF950747ACF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9098E804-88F8-41AD-AB23-BCF950747ACF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9098E804-88F8-41AD-AB23-BCF950747ACF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9098E804-88F8-41AD-AB23-BCF950747ACF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E2125AB-5956-46F6-9832-F2833EDB65D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E2125AB-5956-46F6-9832-F2833EDB65D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E2125AB-5956-46F6-9832-F2833EDB65D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E2125AB-5956-46F6-9832-F2833EDB65D7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{876714ED-47E2-4073-8ECD-AB9975DC4F24}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{876714ED-47E2-4073-8ECD-AB9975DC4F24}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{876714ED-47E2-4073-8ECD-AB9975DC4F24}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{876714ED-47E2-4073-8ECD-AB9975DC4F24}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8C82C119-7B4A-4133-A10F-B589CA59B253}
+	EndGlobalSection
+EndGlobal

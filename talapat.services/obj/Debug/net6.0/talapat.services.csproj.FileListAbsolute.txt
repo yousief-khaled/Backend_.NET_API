@@ -1,0 +1,15 @@
+E:\project_visual\talapat.apis\talapat.services\bin\Debug\net6.0\talapat.services.deps.json
+E:\project_visual\talapat.apis\talapat.services\bin\Debug\net6.0\talapat.services.dll
+E:\project_visual\talapat.apis\talapat.services\bin\Debug\net6.0\talapat.services.pdb
+E:\project_visual\talapat.apis\talapat.services\obj\Debug\net6.0\talapat.services.GeneratedMSBuildEditorConfig.editorconfig
+E:\project_visual\talapat.apis\talapat.services\obj\Debug\net6.0\talapat.services.AssemblyInfoInputs.cache
+E:\project_visual\talapat.apis\talapat.services\obj\Debug\net6.0\talapat.services.AssemblyInfo.cs
+E:\project_visual\talapat.apis\talapat.services\obj\Debug\net6.0\talapat.services.csproj.CoreCompileInputs.cache
+E:\project_visual\talapat.apis\talapat.services\obj\Debug\net6.0\talapat.services.dll
+E:\project_visual\talapat.apis\talapat.services\obj\Debug\net6.0\refint\talapat.services.dll
+E:\project_visual\talapat.apis\talapat.services\obj\Debug\net6.0\talapat.services.pdb
+E:\project_visual\talapat.apis\talapat.services\obj\Debug\net6.0\ref\talapat.services.dll
+E:\project_visual\talapat.apis\talapat.services\bin\Debug\net6.0\talabatDomain.core.dll
+E:\project_visual\talapat.apis\talapat.services\bin\Debug\net6.0\talabatDomain.core.pdb
+E:\project_visual\talapat.apis\talapat.services\obj\Debug\net6.0\talapat.services.csproj.AssemblyReference.cache
+E:\project_visual\talapat.apis\talapat.services\obj\Debug\net6.0\talapat..8BBA7434.Up2Date

@@ -1,0 +1,12 @@
+E:\project_visual\talapat.apis\talabatDomain.core\bin\Debug\net6.0\talabatDomain.core.deps.json
+E:\project_visual\talapat.apis\talabatDomain.core\bin\Debug\net6.0\talabatDomain.core.dll
+E:\project_visual\talapat.apis\talabatDomain.core\bin\Debug\net6.0\talabatDomain.core.pdb
+E:\project_visual\talapat.apis\talabatDomain.core\obj\Debug\net6.0\talabatDomain.core.GeneratedMSBuildEditorConfig.editorconfig
+E:\project_visual\talapat.apis\talabatDomain.core\obj\Debug\net6.0\talabatDomain.core.AssemblyInfoInputs.cache
+E:\project_visual\talapat.apis\talabatDomain.core\obj\Debug\net6.0\talabatDomain.core.AssemblyInfo.cs
+E:\project_visual\talapat.apis\talabatDomain.core\obj\Debug\net6.0\talabatDomain.core.csproj.CoreCompileInputs.cache
+E:\project_visual\talapat.apis\talabatDomain.core\obj\Debug\net6.0\talabatDomain.core.dll
+E:\project_visual\talapat.apis\talabatDomain.core\obj\Debug\net6.0\refint\talabatDomain.core.dll
+E:\project_visual\talapat.apis\talabatDomain.core\obj\Debug\net6.0\talabatDomain.core.pdb
+E:\project_visual\talapat.apis\talabatDomain.core\obj\Debug\net6.0\ref\talabatDomain.core.dll
+E:\project_visual\talapat.apis\talabatDomain.core\obj\Debug\net6.0\talabatDomain.core.csproj.AssemblyReference.cache

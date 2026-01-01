@@ -1,0 +1,15 @@
+E:\project_visual\talapat.apis\talapat.Reposatory\bin\Debug\net6.0\talapat.Reposatory.deps.json
+E:\project_visual\talapat.apis\talapat.Reposatory\bin\Debug\net6.0\talapat.Reposatory.dll
+E:\project_visual\talapat.apis\talapat.Reposatory\bin\Debug\net6.0\talapat.Reposatory.pdb
+E:\project_visual\talapat.apis\talapat.Reposatory\bin\Debug\net6.0\talabatDomain.core.dll
+E:\project_visual\talapat.apis\talapat.Reposatory\bin\Debug\net6.0\talabatDomain.core.pdb
+E:\project_visual\talapat.apis\talapat.Reposatory\obj\Debug\net6.0\talapat.Reposatory.csproj.AssemblyReference.cache
+E:\project_visual\talapat.apis\talapat.Reposatory\obj\Debug\net6.0\talapat.Reposatory.GeneratedMSBuildEditorConfig.editorconfig
+E:\project_visual\talapat.apis\talapat.Reposatory\obj\Debug\net6.0\talapat.Reposatory.AssemblyInfoInputs.cache
+E:\project_visual\talapat.apis\talapat.Reposatory\obj\Debug\net6.0\talapat.Reposatory.AssemblyInfo.cs
+E:\project_visual\talapat.apis\talapat.Reposatory\obj\Debug\net6.0\talapat.Reposatory.csproj.CoreCompileInputs.cache
+E:\project_visual\talapat.apis\talapat.Reposatory\obj\Debug\net6.0\talapat..A2ABF619.Up2Date
+E:\project_visual\talapat.apis\talapat.Reposatory\obj\Debug\net6.0\talapat.Reposatory.dll
+E:\project_visual\talapat.apis\talapat.Reposatory\obj\Debug\net6.0\refint\talapat.Reposatory.dll
+E:\project_visual\talapat.apis\talapat.Reposatory\obj\Debug\net6.0\talapat.Reposatory.pdb
+E:\project_visual\talapat.apis\talapat.Reposatory\obj\Debug\net6.0\ref\talapat.Reposatory.dll

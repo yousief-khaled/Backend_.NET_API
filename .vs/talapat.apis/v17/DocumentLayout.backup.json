@@ -1,0 +1,411 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\project_visual\\talapat.apis\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}|talapat.apis\\talapat.apis.csproj|e:\\project_visual\\talapat.apis\\talapat.apis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}|talapat.apis\\talapat.apis.csproj|solutionrelative:talapat.apis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}|talapat.apis\\talapat.apis.csproj|e:\\project_visual\\talapat.apis\\talapat.apis\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}|talapat.apis\\talapat.apis.csproj|solutionrelative:talapat.apis\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}|talapat.apis\\talapat.apis.csproj|e:\\project_visual\\talapat.apis\\talapat.apis\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}|talapat.apis\\talapat.apis.csproj|solutionrelative:talapat.apis\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}|talapat.apis\\talapat.apis.csproj|e:\\project_visual\\talapat.apis\\talapat.apis\\controllers\\errorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}|talapat.apis\\talapat.apis.csproj|solutionrelative:talapat.apis\\controllers\\errorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876714ED-47E2-4073-8ECD-AB9975DC4F24}|talapat.services\\talapat.services.csproj|e:\\project_visual\\talapat.apis\\talapat.services\\tokeenservicess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876714ED-47E2-4073-8ECD-AB9975DC4F24}|talapat.services\\talapat.services.csproj|solutionrelative:talapat.services\\tokeenservicess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}|talapat.apis\\talapat.apis.csproj|e:\\project_visual\\talapat.apis\\talapat.apis\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}|talapat.apis\\talapat.apis.csproj|solutionrelative:talapat.apis\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}|talapat.apis\\talapat.apis.csproj|e:\\project_visual\\talapat.apis\\talapat.apis\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}|talapat.apis\\talapat.apis.csproj|solutionrelative:talapat.apis\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876714ED-47E2-4073-8ECD-AB9975DC4F24}|talapat.services\\talapat.services.csproj|e:\\project_visual\\talapat.apis\\talapat.services\\talapat.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{876714ED-47E2-4073-8ECD-AB9975DC4F24}|talapat.services\\talapat.services.csproj|solutionrelative:talapat.services\\talapat.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9098E804-88F8-41AD-AB23-BCF950747ACF}|talabatDomain.core\\talabatDomain.core.csproj|e:\\project_visual\\talapat.apis\\talabatdomain.core\\services\\itokenservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9098E804-88F8-41AD-AB23-BCF950747ACF}|talabatDomain.core\\talabatDomain.core.csproj|solutionrelative:talabatdomain.core\\services\\itokenservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9098E804-88F8-41AD-AB23-BCF950747ACF}|talabatDomain.core\\talabatDomain.core.csproj|e:\\project_visual\\talapat.apis\\talabatdomain.core\\talabatdomain.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9098E804-88F8-41AD-AB23-BCF950747ACF}|talabatDomain.core\\talabatDomain.core.csproj|solutionrelative:talabatdomain.core\\talabatdomain.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E2125AB-5956-46F6-9832-F2833EDB65D7}|talapat.Reposatory\\talapat.Reposatory.csproj|e:\\project_visual\\talapat.apis\\talapat.reposatory\\kindproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E2125AB-5956-46F6-9832-F2833EDB65D7}|talapat.Reposatory\\talapat.Reposatory.csproj|solutionrelative:talapat.reposatory\\kindproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9098E804-88F8-41AD-AB23-BCF950747ACF}|talabatDomain.core\\talabatDomain.core.csproj|e:\\project_visual\\talapat.apis\\talabatdomain.core\\models\\identity\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9098E804-88F8-41AD-AB23-BCF950747ACF}|talabatDomain.core\\talabatDomain.core.csproj|solutionrelative:talabatdomain.core\\models\\identity\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9098E804-88F8-41AD-AB23-BCF950747ACF}|talabatDomain.core\\talabatDomain.core.csproj|e:\\project_visual\\talapat.apis\\talabatdomain.core\\models\\productbrand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9098E804-88F8-41AD-AB23-BCF950747ACF}|talabatDomain.core\\talabatDomain.core.csproj|solutionrelative:talabatdomain.core\\models\\productbrand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9098E804-88F8-41AD-AB23-BCF950747ACF}|talabatDomain.core\\talabatDomain.core.csproj|e:\\project_visual\\talapat.apis\\talabatdomain.core\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9098E804-88F8-41AD-AB23-BCF950747ACF}|talabatDomain.core\\talabatDomain.core.csproj|solutionrelative:talabatdomain.core\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9098E804-88F8-41AD-AB23-BCF950747ACF}|talabatDomain.core\\talabatDomain.core.csproj|e:\\project_visual\\talapat.apis\\talabatdomain.core\\models\\identity\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9098E804-88F8-41AD-AB23-BCF950747ACF}|talabatDomain.core\\talabatDomain.core.csproj|solutionrelative:talabatdomain.core\\models\\identity\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}|talapat.apis\\talapat.apis.csproj|e:\\project_visual\\talapat.apis\\talapat.apis\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}|talapat.apis\\talapat.apis.csproj|solutionrelative:talapat.apis\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}|talapat.apis\\talapat.apis.csproj|e:\\project_visual\\talapat.apis\\talapat.apis\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}|talapat.apis\\talapat.apis.csproj|solutionrelative:talapat.apis\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}|talapat.apis\\talapat.apis.csproj|e:\\project_visual\\talapat.apis\\talapat.apis\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}|talapat.apis\\talapat.apis.csproj|solutionrelative:talapat.apis\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}|talapat.apis\\talapat.apis.csproj|e:\\project_visual\\talapat.apis\\talapat.apis\\erors\\apiexcptionsresponce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41B002D-10BE-466D-83D9-F3A6D14DFEE3}|talapat.apis\\talapat.apis.csproj|solutionrelative:talapat.apis\\erors\\apiexcptionsresponce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E2125AB-5956-46F6-9832-F2833EDB65D7}|talapat.Reposatory\\talapat.Reposatory.csproj|e:\\project_visual\\talapat.apis\\talapat.reposatory\\identity\\appidentitydpcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E2125AB-5956-46F6-9832-F2833EDB65D7}|talapat.Reposatory\\talapat.Reposatory.csproj|solutionrelative:talapat.reposatory\\identity\\appidentitydpcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E2125AB-5956-46F6-9832-F2833EDB65D7}|talapat.Reposatory\\talapat.Reposatory.csproj|e:\\project_visual\\talapat.apis\\talapat.reposatory\\identity\\appidentityseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E2125AB-5956-46F6-9832-F2833EDB65D7}|talapat.Reposatory\\talapat.Reposatory.csproj|solutionrelative:talapat.reposatory\\identity\\appidentityseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E2125AB-5956-46F6-9832-F2833EDB65D7}|talapat.Reposatory\\talapat.Reposatory.csproj|e:\\project_visual\\talapat.apis\\talapat.reposatory\\identity\\migrations\\20251207102009_identitycreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E2125AB-5956-46F6-9832-F2833EDB65D7}|talapat.Reposatory\\talapat.Reposatory.csproj|solutionrelative:talapat.reposatory\\identity\\migrations\\20251207102009_identitycreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E2125AB-5956-46F6-9832-F2833EDB65D7}|talapat.Reposatory\\talapat.Reposatory.csproj|e:\\project_visual\\talapat.apis\\talapat.reposatory\\talapat.reposatory.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1E2125AB-5956-46F6-9832-F2833EDB65D7}|talapat.Reposatory\\talapat.Reposatory.csproj|solutionrelative:talapat.reposatory\\talapat.reposatory.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "productController.cs",
+              "DocumentMoniker": "E:\\project_visual\\talapat.apis\\talapat.apis\\Controllers\\productController.cs",
+              "RelativeDocumentMoniker": "talapat.apis\\Controllers\\productController.cs",
+              "ToolTip": "E:\\project_visual\\talapat.apis\\talapat.apis\\Controllers\\productController.cs",
+              "RelativeToolTip": "talapat.apis\\Controllers\\productController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAgwCIAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T15:33:29.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ErrorController.cs",
+              "DocumentMoniker": "E:\\project_visual\\talapat.apis\\talapat.apis\\Controllers\\ErrorController.cs",
+              "RelativeDocumentMoniker": "talapat.apis\\Controllers\\ErrorController.cs",
+              "ToolTip": "E:\\project_visual\\talapat.apis\\talapat.apis\\Controllers\\ErrorController.cs",
+              "RelativeToolTip": "talapat.apis\\Controllers\\ErrorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T15:33:28.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "tokeenservicess.cs",
+              "DocumentMoniker": "E:\\project_visual\\talapat.apis\\talapat.services\\tokeenservicess.cs",
+              "RelativeDocumentMoniker": "talapat.services\\tokeenservicess.cs",
+              "ToolTip": "E:\\project_visual\\talapat.apis\\talapat.services\\tokeenservicess.cs",
+              "RelativeToolTip": "talapat.services\\tokeenservicess.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAADYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T14:10:50.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "talabatDomain.core",
+              "DocumentMoniker": "E:\\project_visual\\talapat.apis\\talabatDomain.core\\talabatDomain.core.csproj",
+              "RelativeDocumentMoniker": "talabatDomain.core\\talabatDomain.core.csproj",
+              "ToolTip": "E:\\project_visual\\talapat.apis\\talabatDomain.core\\talabatDomain.core.csproj",
+              "RelativeToolTip": "talabatDomain.core\\talabatDomain.core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-07T14:08:39.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "talapat.services",
+              "DocumentMoniker": "E:\\project_visual\\talapat.apis\\talapat.services\\talapat.services.csproj",
+              "RelativeDocumentMoniker": "talapat.services\\talapat.services.csproj",
+              "ToolTip": "E:\\project_visual\\talapat.apis\\talapat.services\\talapat.services.csproj",
+              "RelativeToolTip": "talapat.services\\talapat.services.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-07T14:06:36.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Accountcontroller.cs",
+              "DocumentMoniker": "E:\\project_visual\\talapat.apis\\talapat.apis\\Controllers\\Accountcontroller.cs",
+              "RelativeDocumentMoniker": "talapat.apis\\Controllers\\Accountcontroller.cs",
+              "ToolTip": "E:\\project_visual\\talapat.apis\\talapat.apis\\Controllers\\Accountcontroller.cs",
+              "RelativeToolTip": "talapat.apis\\Controllers\\Accountcontroller.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwD0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T11:52:03.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "talapat.Reposatory.csproj",
+              "DocumentMoniker": "E:\\project_visual\\talapat.apis\\talapat.Reposatory\\talapat.Reposatory.csproj",
+              "RelativeDocumentMoniker": "talapat.Reposatory\\talapat.Reposatory.csproj",
+              "ToolTip": "E:\\project_visual\\talapat.apis\\talapat.Reposatory\\talapat.Reposatory.csproj",
+              "RelativeToolTip": "talapat.Reposatory\\talapat.Reposatory.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-07T10:00:37.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\project_visual\\talapat.apis\\talapat.apis\\Program.cs",
+              "RelativeDocumentMoniker": "talapat.apis\\Program.cs",
+              "ToolTip": "E:\\project_visual\\talapat.apis\\talapat.apis\\Program.cs",
+              "RelativeToolTip": "talapat.apis\\Program.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAwwEIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T10:11:20.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "E:\\project_visual\\talapat.apis\\talapat.apis\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "talapat.apis\\WeatherForecast.cs",
+              "ToolTip": "E:\\project_visual\\talapat.apis\\talapat.apis\\WeatherForecast.cs",
+              "RelativeToolTip": "talapat.apis\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T15:31:55.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\project_visual\\talapat.apis\\talapat.apis\\appsettings.json",
+              "RelativeDocumentMoniker": "talapat.apis\\appsettings.json",
+              "ToolTip": "E:\\project_visual\\talapat.apis\\talapat.apis\\appsettings.json",
+              "RelativeToolTip": "talapat.apis\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-07T10:13:47.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ItokenServices.cs",
+              "DocumentMoniker": "E:\\project_visual\\talapat.apis\\talabatDomain.core\\services\\ItokenServices.cs",
+              "RelativeDocumentMoniker": "talabatDomain.core\\services\\ItokenServices.cs",
+              "ToolTip": "E:\\project_visual\\talapat.apis\\talabatDomain.core\\services\\ItokenServices.cs",
+              "RelativeToolTip": "talabatDomain.core\\services\\ItokenServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T14:09:31.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "product.cs",
+              "DocumentMoniker": "E:\\project_visual\\talapat.apis\\talabatDomain.core\\models\\product.cs",
+              "RelativeDocumentMoniker": "talabatDomain.core\\models\\product.cs",
+              "ToolTip": "E:\\project_visual\\talapat.apis\\talabatDomain.core\\models\\product.cs",
+              "RelativeToolTip": "talabatDomain.core\\models\\product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T13:08:30.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductBrand.cs",
+              "DocumentMoniker": "E:\\project_visual\\talapat.apis\\talabatDomain.core\\models\\ProductBrand.cs",
+              "RelativeDocumentMoniker": "talabatDomain.core\\models\\ProductBrand.cs",
+              "ToolTip": "E:\\project_visual\\talapat.apis\\talabatDomain.core\\models\\ProductBrand.cs",
+              "RelativeToolTip": "talabatDomain.core\\models\\ProductBrand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T13:08:33.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "kindproduct.cs",
+              "DocumentMoniker": "E:\\project_visual\\talapat.apis\\talapat.Reposatory\\kindproduct.cs",
+              "RelativeDocumentMoniker": "talapat.Reposatory\\kindproduct.cs",
+              "ToolTip": "E:\\project_visual\\talapat.apis\\talapat.Reposatory\\kindproduct.cs",
+              "RelativeToolTip": "talapat.Reposatory\\kindproduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T09:34:27.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appidentityseed.cs",
+              "DocumentMoniker": "E:\\project_visual\\talapat.apis\\talapat.Reposatory\\identity\\appidentityseed.cs",
+              "RelativeDocumentMoniker": "talapat.Reposatory\\identity\\appidentityseed.cs",
+              "ToolTip": "E:\\project_visual\\talapat.apis\\talapat.Reposatory\\identity\\appidentityseed.cs",
+              "RelativeToolTip": "talapat.Reposatory\\identity\\appidentityseed.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T10:34:23.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "logindto.cs",
+              "DocumentMoniker": "E:\\project_visual\\talapat.apis\\talapat.apis\\DTos\\logindto.cs",
+              "RelativeDocumentMoniker": "talapat.apis\\DTos\\logindto.cs",
+              "ToolTip": "E:\\project_visual\\talapat.apis\\talapat.apis\\DTos\\logindto.cs",
+              "RelativeToolTip": "talapat.apis\\DTos\\logindto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T12:20:40.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "userdto.cs",
+              "DocumentMoniker": "E:\\project_visual\\talapat.apis\\talapat.apis\\DTos\\userdto.cs",
+              "RelativeDocumentMoniker": "talapat.apis\\DTos\\userdto.cs",
+              "ToolTip": "E:\\project_visual\\talapat.apis\\talapat.apis\\DTos\\userdto.cs",
+              "RelativeToolTip": "talapat.apis\\DTos\\userdto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T11:54:40.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "registerdto.cs",
+              "DocumentMoniker": "E:\\project_visual\\talapat.apis\\talapat.apis\\DTos\\registerdto.cs",
+              "RelativeDocumentMoniker": "talapat.apis\\DTos\\registerdto.cs",
+              "ToolTip": "E:\\project_visual\\talapat.apis\\talapat.apis\\DTos\\registerdto.cs",
+              "RelativeToolTip": "talapat.apis\\DTos\\registerdto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T11:56:26.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "address.cs",
+              "DocumentMoniker": "E:\\project_visual\\talapat.apis\\talabatDomain.core\\models\\identity\\address.cs",
+              "RelativeDocumentMoniker": "talabatDomain.core\\models\\identity\\address.cs",
+              "ToolTip": "E:\\project_visual\\talapat.apis\\talabatDomain.core\\models\\identity\\address.cs",
+              "RelativeToolTip": "talabatDomain.core\\models\\identity\\address.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T09:37:35.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appidentitydpContext.cs",
+              "DocumentMoniker": "E:\\project_visual\\talapat.apis\\talapat.Reposatory\\identity\\appidentitydpContext.cs",
+              "RelativeDocumentMoniker": "talapat.Reposatory\\identity\\appidentitydpContext.cs",
+              "ToolTip": "E:\\project_visual\\talapat.apis\\talapat.Reposatory\\identity\\appidentitydpContext.cs",
+              "RelativeToolTip": "talapat.Reposatory\\identity\\appidentitydpContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T10:01:25.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appuser.cs",
+              "DocumentMoniker": "E:\\project_visual\\talapat.apis\\talabatDomain.core\\models\\identity\\appuser.cs",
+              "RelativeDocumentMoniker": "talabatDomain.core\\models\\identity\\appuser.cs",
+              "ToolTip": "E:\\project_visual\\talapat.apis\\talabatDomain.core\\models\\identity\\appuser.cs",
+              "RelativeToolTip": "talabatDomain.core\\models\\identity\\appuser.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T09:35:44.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "apiExcptionsresponce.cs",
+              "DocumentMoniker": "E:\\project_visual\\talapat.apis\\talapat.apis\\Erors\\apiExcptionsresponce.cs",
+              "RelativeDocumentMoniker": "talapat.apis\\Erors\\apiExcptionsresponce.cs",
+              "ToolTip": "E:\\project_visual\\talapat.apis\\talapat.apis\\Erors\\apiExcptionsresponce.cs",
+              "RelativeToolTip": "talapat.apis\\Erors\\apiExcptionsresponce.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T12:51:59.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20251207102009_identitycreate.cs",
+              "DocumentMoniker": "E:\\project_visual\\talapat.apis\\talapat.Reposatory\\identity\\Migrations\\20251207102009_identitycreate.cs",
+              "RelativeDocumentMoniker": "talapat.Reposatory\\identity\\Migrations\\20251207102009_identitycreate.cs",
+              "ToolTip": "E:\\project_visual\\talapat.apis\\talapat.Reposatory\\identity\\Migrations\\20251207102009_identitycreate.cs",
+              "RelativeToolTip": "talapat.Reposatory\\identity\\Migrations\\20251207102009_identitycreate.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T10:20:09.425Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
